@@ -31,6 +31,7 @@ A curated, action-first defense kit against scams, fraud and social engineering 
 - [📈 Investment & Crypto Long-Cons](#-investment--crypto-long-cons)
 - [🔐 Accounts They Target First](#-accounts-they-target-first)
 - [📱 Device & Network Hygiene](#-device--network-hygiene)
+- [💾 'Free' Software Traps](#-free-software-traps)
 - [🧓 Protect Your Parents & Grandparents](#-protect-your-parents--grandparents)
 - [🕵️ From the Fraud Playbook](#-from-the-fraud-playbook)
 - [⏰ First 72 Hours](#-first-72-hours)
@@ -166,6 +167,18 @@ Boring, quiet, and responsible for stopping more scams than any app on this list
 - 📋 **Set up Find My before you need it** — Enable Find My (Apple) or Find Hub (Android), remote lock and remote wipe *now*. After a theft is the wrong time to learn these exist. `Free`
 - 📋 **Hide lock-screen previews** — If your texts and authenticator codes show on your locked screen, anyone holding your phone holds your second factor. Set notifications to show content only when unlocked. `Free`
 - **[Google Security Checkup](https://myaccount.google.com/security-checkup)** — A five-minute guided audit of the account everything else resets through: old devices, third-party access, recovery options. Run it once a year. `Free`
+
+## 💾 'Free' Software Traps
+
+Paid software offered free is one of the oldest malware delivery systems on the internet. The program is the bait — what rides along with it is the point.
+
+- 📋 **The crack is the delivery truck** — "Free" downloads of paid programs (Photoshop, Office, music and video tools) are a top channel for infostealers: malware that lifts your browser passwords, login cookies and crypto wallets in the first minutes after install. If the software costs money and the site doesn't, you're what's being sold. `Free`
+- 📋 **Learn the lure shapes** — A YouTube video with the download link in the description. A site ranking high on Google for "[program] free download." A ZIP file that needs a password "to work" — the password exists so antivirus can't scan inside it first. Same trap, different costumes. `Free`
+- 📋 **"Disable your antivirus" means stop** — An installer that demands you turn off your security software, run it as administrator, or exclude its folder from scans is asking you to unlock the door yourself. Real software never needs this. The instruction is the tell. `Free`
+- **[VirusTotal](https://www.virustotal.com)** — Upload any downloaded file before you run it and dozens of antivirus engines check it at once. A clean result isn't a guarantee, but a file that lights up here never gets opened. `Free`
+- 📋 **Check the maker's own door first** — Most professional software has a free trial, a student price, a free tier, or a pay-monthly plan on the maker's own site. Five minutes there beats a stranger's ZIP file — the "deal" sites count on you never checking. `Free`
+- **[Malwarebytes](https://www.malwarebytes.com)** — The free scanner is the standard first cleanup pass after a bad install; it catches the stealers and loaders ordinary antivirus often misses. Run it before you trust the machine again. `Freemium`
+- 📋 **If you already ran one** — Assume every password saved in that browser is burned. From a different, clean device, change your email password first, then banking, then the rest, turning on two-factor as you go — the email account is the master key to every password reset. `Free`
 
 ## 🧓 Protect Your Parents & Grandparents
 
