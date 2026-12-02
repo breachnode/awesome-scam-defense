@@ -62,7 +62,7 @@ Robocalls and scam texts depend on you picking up and staying on the line. Starv
 - **[YouMail](https://www.youmail.com)** — Robocall blocking plus visual voicemail, backed by one of the largest spam-call databases in the U.S. `Freemium`
 - **[Hiya](https://www.hiya.com)** — Caller ID that labels spam and scam risk before you answer. `Freemium`
 - **[RoboKiller](https://www.robokiller.com)** — Blocks spam calls and wastes robocallers' time with answer bots, so your number becomes expensive to dial. `Paid`
-- **Your carrier's built-in blocker** — [T-Mobile Scam Shield](https://www.t-mobile.com/benefits/scam-shield), [AT&T ActiveArmor](https://www.att.com/security/activearmor/), [Verizon Call Filter](https://www.verizon.com/solutions-and-services/call-filter/). Already in your plan, probably switched off. Turn it on. `Freemium`
+- **Your carrier's built-in blocker** — [T-Mobile Scam Shield](https://www.t-mobile.com/benefits/scam-shield), [AT&T ActiveArmor](https://www.att.com/security/active-armor/), [Verizon Call Filter](https://www.verizon.com/solutions-and-services/call-filter/). Already in your plan, probably switched off. Turn it on. `Freemium`
 - **[Google Voice](https://voice.google.com)** — A free second number for forms, listings and strangers. When it gets burned by spam, your real number hasn't. `Freemium`
 - **[MySudo](https://mysudo.com)** — Private alias phone numbers and emails you can hand out instead of your own — one for selling, one for signups, none of them you. `Paid`
 - 📋 **Silence unknown callers** — Turn on iPhone's Silence Unknown Callers or Android's call screening. Real people leave a message; robocallers hang up. The quiet is the feature. `Free`
