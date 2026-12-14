@@ -137,6 +137,7 @@ The slow scams don't ask for your password. They ask for your trust, over weeks,
 
 - **[Investor.gov](https://www.investor.gov)** — The SEC's investor site: verify whether a person or firm is actually registered, and read the current fraud playbooks in plain English before you wire anything. `Free`
 - **[FINRA BrokerCheck](https://brokercheck.finra.org)** — Look up any broker or firm: licenses, employment history, and disciplinary record. An advisor who isn't in here isn't an advisor. `Free`
+- **[Trading Scam Red Flags](https://github.com/spectarfx/trading-scam-red-flags)** — A plain-English checklist of eight scams aimed at forex and prop-firm traders (password requests, "pay to withdraw", recovery fees), each with one rule to decide in advance and what to do if you already paid. `Free`
 - 📋 **The pig-butchering pattern** — A friendly stranger (often a wrong number) builds a relationship, casually mentions crypto profits, and steers you to a platform where your balance grows on screen — until withdrawing requires "taxes" or "fees." The platform, the profits and the friend are all the same operation. `Free`
 - 📋 **The guaranteed-returns rule** — Guaranteed high returns with low risk do not exist as a retail product. The word "guaranteed" next to a big number is not a feature of the offer; it is the entire fraud. `Free`
 - 📋 **The celebrity rule** — A famous face "doubling your crypto" or endorsing a trading platform in a video is an AI edit until you verify it on the person's own official channel. Fame is the cheapest costume deepfakes own. `Free`
